@@ -1,0 +1,3 @@
+"""Smart Document & Invoice Extractor Backend Package."""
+
+__version__ = "1.0.0"

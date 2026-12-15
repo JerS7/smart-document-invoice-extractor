@@ -1,0 +1,26 @@
+====================================================================
+                         TAX INVOICE / FAKTUR
+====================================================================
+Vendor: PT Nusantara Digital Solusi
+Address: Jl. Jenderal Sudirman Kav. 52-53, Jakarta Selatan 12190
+Invoice No: INV-NDS-2026-0842
+Invoice Date: 2026-11-18
+Due Date: 2026-12-18
+
+Bill To:
+PT Sinar Logistik Terpadu
+Jl. Gatot Subroto No. 88, Jakarta
+
+--------------------------------------------------------------------
+Description                                   Qty    Unit Price        Total
+--------------------------------------------------------------------
+Backend Microservices Refactoring              1     8500000        8500000
+AI Document OCR & Extraction Pipeline          1    12000000       12000000
+Managed Cloud Hosting & Monitoring (Months)    3     1500000        4500000
+--------------------------------------------------------------------
+Subtotal:                                                     IDR 25,000,000
+PPN (11%):                                                     IDR 2,750,000
+Grand Total:                                                  IDR 27,750,000
+====================================================================
+Payment Terms: Net 30 Days via Bank Central Asia (BCA) Corporate Account.
+Thank you for trusting PT Nusantara Digital Solusi.
